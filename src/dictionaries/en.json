@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "Home",
+    "collections": "Collections",
+    "mens": "Men's Perfumes",
+    "womens": "Women's Perfumes",
+    "unisex": "Unisex Perfumes",
+    "bestSellers": "Best Sellers",
+    "acFragrances": "AC Fragrances",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "tagline": "Premium Luxury Fragrances"
+  },
+  "hero": {
+    "title": "DEZARTI",
+    "subtitle": "ARTISTRY IN SCENT",
+    "description": "An editorial collection of high-fashion fragrances crafted for the discerning connoisseur. Capturing the invisible element of luxury.",
+    "cta": "Explore Collection",
+    "bestSellers": "Shop Best Sellers"
+  },
+  "narrative": {
+    "title": "The Philosophy",
+    "heading": "An Invisible Couture",
+    "paragraph1": "Dezarti is built upon the art of olfactory sculpture. We view perfume not as a simple accessory, but as the final layer of haute couture—an invisible garment that lingers in the memory long after its wearer has departed.",
+    "paragraph2": "Each blend is meticulously aged in our ateliers, using ingredients gathered from the fields of Grasse to the mountains of Oman. We seek balance in contradiction: heavy woods softened by rare iris; bright citrus grounded in rich agarwood.",
+    "discover": "Our Heritage"
+  },
+  "catalog": {
+    "title": "The Perfume Atelier",
+    "subtitle": "Discover the Dezarti Collections",
+    "all": "All Fragrances",
+    "men": "Men's",
+    "women": "Women's",
+    "unisex": "Unisex",
+    "ambient": "AC & Home",
+    "price": "Price",
+    "size": "Size",
+    "concentration": "Concentration",
+    "topNotes": "Top Notes",
+    "heartNotes": "Heart Notes",
+    "baseNotes": "Base Notes",
+    "inquire": "Inquire via WhatsApp",
+    "viewDetails": "View Details",
+    "noProducts": "No fragrances found in this collection."
+  },
+  "ambient": {
+    "title": "AC & Ambient Fragrances",
+    "subtitle": "Elevate Your Space",
+    "description": "Our collection of luxury air conditioner and home ambient scents transforms any room into a high-fashion sensory experience. Designed for diffusion systems and premium home integration.",
+    "cta": "Inquire for System Setup"
+  },
+  "about": {
+    "title": "Dezarti",
+    "subtitle": "THE BRAND STORY",
+    "section1Title": "The Vision",
+    "section1Text": "Founded in Milan and rooted in Middle Eastern heritage, Dezarti bridges the gap between classic European perfumery and rich, traditional oriental ingredients. Our creations represent a timeless conversation between light and shadow, tradition and modernity.",
+    "section2Title": "The Craftsmanship",
+    "section2Text": "Every bottle of Dezarti is individually finished and sealed. We source only Extrait de Parfum concentrations—ensuring unparalleled longevity, sillage, and complexity on the skin. We do not mass-produce; we curate limited editions for the select few."
+  },
+  "contact": {
+    "title": "Contact the House",
+    "subtitle": "Get in touch for bespoke orders & consultation",
+    "name": "Your Name",
+    "email": "Email Address",
+    "message": "Message / Enquiry Details",
+    "submitting": "Sending Enquiry...",
+    "submit": "Submit Enquiry",
+    "success": "Thank you. Your message has been received by the House. We will reply within 24 hours.",
+    "errors": {
+      "name": "Name is required.",
+      "email": "Please enter a valid email address.",
+      "message": "Enquiry details must be at least 10 characters."
+    },
+    "details": "Boutique Location",
+    "address": "Dezarti Luxury Salon, Level 2, Downtown Boulevard, Dubai, UAE",
+    "phone": "Phone: +971 4 555 0192",
+    "workingHours": "Hours: Mon - Sat, 10:00 AM - 10:00 PM"
+  },
+  "whatsapp": {
+    "widgetText": "Inquire with a Fragrance Advisor",
+    "widgetHello": "Hello! Welcome to the House of Dezarti. How may we assist you today?",
+    "widgetCta": "Start Chat",
+    "queryMessage": "Hello Dezarti, I am writing to inquire about your luxury fragrance collections..."
+  }
+}
